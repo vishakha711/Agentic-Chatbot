@@ -1,0 +1,5 @@
+langgraph==1.2.0
+langchain-groq
+python-dotenv==1.2.2
+pydantic==2.10.4
+streamlit
